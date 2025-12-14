@@ -1,0 +1,8 @@
+# Di folder EfficientNet/
+cat > requirements.txt << 'EOF'
+flask==3.0.0
+tensorflow==2.15.0
+numpy==1.24.3
+opencv-python==4.8.1.78
+Werkzeug==3.0.1
+EOF
